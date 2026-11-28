@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-11-28T05:18:21.212541Z",
+  "generated_at": "2026-11-28T19:14:14.589368Z",
   "status": {
     "state": "ready",
     "message": "市場データを正常に取得しました。"
@@ -40,13 +40,13 @@
       "delta": 0.0,
       "unit": "%",
       "decimals": 3,
-      "observed_at": "2026-11-27T17:30:00Z",
+      "observed_at": "2026-11-27T18:30:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     "nasdaq100_drawdown": {
       "label": "NASDAQ 100 Drawdown",
       "value": -14.88,
-      "delta": -0.57,
+      "delta": 0.0,
       "unit": "%",
       "decimals": 2,
       "observed_at": "2026-11-27T16:30:00Z",
