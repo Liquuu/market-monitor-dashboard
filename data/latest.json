@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-11-30T04:04:59.201591Z",
+  "generated_at": "2026-11-30T04:52:14.118719Z",
   "status": {
     "state": "ready",
     "message": "市場データを正常に取得しました。"
@@ -27,11 +27,11 @@
     },
     "brent": {
       "label": "Brent Crude Oil Futures",
-      "value": 90.1,
-      "delta": 0.0,
+      "value": 91.86,
+      "delta": 1.76,
       "unit": "USD/bbl",
       "decimals": 2,
-      "observed_at": "2026-11-27T17:30:00Z",
+      "observed_at": "2026-11-30T04:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF/"
     },
     "us10y": {
