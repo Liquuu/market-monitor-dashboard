@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-08T01:42:21.010406Z",
+  "generated_at": "2026-12-08T22:43:05.398107Z",
   "status": {
     "state": "ready",
     "message": "市場データを正常に取得しました。"
@@ -9,47 +9,47 @@
   "metrics": {
     "skew": {
       "label": "Cboe SKEW Index",
-      "value": 146.93,
-      "delta": -5.3,
+      "value": 145.27,
+      "delta": -1.66,
       "unit": "index",
       "decimals": 2,
-      "observed_at": "2026-12-07T05:00:00Z",
+      "observed_at": "2026-12-08T05:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ESKEW/"
     },
     "vix": {
       "label": "Cboe Volatility Index",
-      "value": 23.26,
-      "delta": 1.61,
+      "value": 21.83,
+      "delta": -1.43,
       "unit": "index",
       "decimals": 2,
-      "observed_at": "2026-12-07T21:00:00Z",
+      "observed_at": "2026-12-08T21:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     "brent": {
       "label": "Brent Crude Oil Futures",
-      "value": 89.39,
-      "delta": -3.62,
+      "value": 90.72,
+      "delta": 1.33,
       "unit": "USD/bbl",
       "decimals": 2,
-      "observed_at": "2026-12-08T01:00:00Z",
+      "observed_at": "2026-12-08T21:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF/"
     },
     "us10y": {
       "label": "US 10-Year Treasury Yield",
       "value": 5.004,
-      "delta": -0.018,
+      "delta": 0.0,
       "unit": "%",
       "decimals": 3,
-      "observed_at": "2026-12-07T19:20:00Z",
+      "observed_at": "2026-12-08T19:20:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     "nasdaq100_drawdown": {
       "label": "NASDAQ 100 Drawdown",
-      "value": -15.27,
-      "delta": -1.41,
+      "value": -14.51,
+      "delta": 0.76,
       "unit": "%",
       "decimals": 2,
-      "observed_at": "2026-12-07T20:30:00Z",
+      "observed_at": "2026-12-08T20:30:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ENDX/"
     }
   },
