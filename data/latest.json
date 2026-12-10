@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-09T08:18:56.134363Z",
+  "generated_at": "2026-12-10T01:52:39.895761Z",
   "status": {
     "state": "ready",
     "message": "市場データを正常に取得しました。"
@@ -9,47 +9,47 @@
   "metrics": {
     "skew": {
       "label": "Cboe SKEW Index",
-      "value": 145.27,
-      "delta": 0.0,
+      "value": 137.02,
+      "delta": -8.25,
       "unit": "index",
       "decimals": 2,
-      "observed_at": "2026-12-08T05:00:00Z",
+      "observed_at": "2026-12-09T05:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ESKEW/"
     },
     "vix": {
       "label": "Cboe Volatility Index",
-      "value": 21.83,
-      "delta": 0.0,
+      "value": 20.71,
+      "delta": -1.12,
       "unit": "index",
       "decimals": 2,
-      "observed_at": "2026-12-08T21:00:00Z",
+      "observed_at": "2026-12-09T21:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     "brent": {
       "label": "Brent Crude Oil Futures",
-      "value": 88.67,
-      "delta": -2.05,
+      "value": 87.18,
+      "delta": -1.49,
       "unit": "USD/bbl",
       "decimals": 2,
-      "observed_at": "2026-12-09T08:00:00Z",
+      "observed_at": "2026-12-10T01:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF/"
     },
     "us10y": {
       "label": "US 10-Year Treasury Yield",
-      "value": 5.004,
-      "delta": 0.0,
+      "value": 4.937,
+      "delta": -0.067,
       "unit": "%",
       "decimals": 3,
-      "observed_at": "2026-12-08T19:20:00Z",
+      "observed_at": "2026-12-09T19:20:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     "nasdaq100_drawdown": {
       "label": "NASDAQ 100 Drawdown",
-      "value": -14.51,
-      "delta": 0.0,
+      "value": -14.0,
+      "delta": 0.51,
       "unit": "%",
       "decimals": 2,
-      "observed_at": "2026-12-08T20:30:00Z",
+      "observed_at": "2026-12-09T20:30:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ENDX/"
     }
   },
