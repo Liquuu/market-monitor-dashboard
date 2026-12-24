@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-23T18:20:45.402941Z",
+  "generated_at": "2026-12-24T03:56:28.404794Z",
   "status": {
     "state": "ready",
     "message": "市場データを正常に取得しました。"
@@ -9,47 +9,47 @@
   "metrics": {
     "skew": {
       "label": "Cboe SKEW Index",
-      "value": 150.7,
-      "delta": -1.64,
+      "value": 154.8,
+      "delta": 4.1,
       "unit": "index",
       "decimals": 2,
-      "observed_at": "2026-12-21T05:00:00Z",
+      "observed_at": "2026-12-23T05:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ESKEW/"
     },
     "vix": {
       "label": "Cboe Volatility Index",
-      "value": 16.18,
-      "delta": -1.18,
+      "value": 15.68,
+      "delta": -0.5,
       "unit": "index",
       "decimals": 2,
-      "observed_at": "2026-12-23T18:00:00Z",
+      "observed_at": "2026-12-23T21:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     "brent": {
       "label": "Brent Crude Oil Futures",
-      "value": 88.63,
-      "delta": -2.14,
+      "value": 88.11,
+      "delta": -0.52,
       "unit": "USD/bbl",
       "decimals": 2,
-      "observed_at": "2026-12-23T18:00:00Z",
+      "observed_at": "2026-12-24T03:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF/"
     },
     "us10y": {
       "label": "US 10-Year Treasury Yield",
-      "value": 5.032,
-      "delta": 0.021,
+      "value": 5.028,
+      "delta": -0.004,
       "unit": "%",
       "decimals": 3,
-      "observed_at": "2026-12-23T17:20:00Z",
+      "observed_at": "2026-12-23T19:20:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     "nasdaq100_drawdown": {
       "label": "NASDAQ 100 Drawdown",
-      "value": -11.19,
-      "delta": 0.67,
+      "value": -10.78,
+      "delta": 0.41,
       "unit": "%",
       "decimals": 2,
-      "observed_at": "2026-12-23T17:30:00Z",
+      "observed_at": "2026-12-23T20:30:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ENDX/"
     }
   },

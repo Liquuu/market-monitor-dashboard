@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T18:20:45.402941Z",
+  "updated_at": "2026-12-24T03:56:28.404794Z",
   "observations": [
     {
       "captured_at": "2026-08-27T02:15:34.272559Z",
@@ -4499,6 +4499,31 @@
         "nasdaq100_drawdown": {
           "value": -11.19,
           "observed_at": "2026-12-23T17:30:00Z"
+        }
+      }
+    },
+    {
+      "captured_at": "2026-12-24T03:56:28.404794Z",
+      "metrics": {
+        "skew": {
+          "value": 154.8,
+          "observed_at": "2026-12-23T05:00:00Z"
+        },
+        "vix": {
+          "value": 15.68,
+          "observed_at": "2026-12-23T21:00:00Z"
+        },
+        "brent": {
+          "value": 88.11,
+          "observed_at": "2026-12-24T03:00:00Z"
+        },
+        "us10y": {
+          "value": 5.028,
+          "observed_at": "2026-12-23T19:20:00Z"
+        },
+        "nasdaq100_drawdown": {
+          "value": -10.78,
+          "observed_at": "2026-12-23T20:30:00Z"
         }
       }
     }
