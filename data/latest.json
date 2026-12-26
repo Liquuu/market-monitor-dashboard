@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-25T18:00:32.360053Z",
+  "generated_at": "2026-12-26T03:39:55.887709Z",
   "status": {
     "state": "ready",
     "message": "市場データを正常に取得しました。"
@@ -36,11 +36,11 @@
     },
     "us10y": {
       "label": "US 10-Year Treasury Yield",
-      "value": 5.032,
-      "delta": 0.004,
+      "value": 5.028,
+      "delta": -0.004,
       "unit": "%",
       "decimals": 3,
-      "observed_at": "2026-12-24T18:30:00Z",
+      "observed_at": "2026-12-24T17:30:00Z",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     "nasdaq100_drawdown": {
