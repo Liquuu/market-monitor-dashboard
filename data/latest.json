@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-28T02:44:52.090234Z",
+  "generated_at": "2026-12-28T03:43:30.479347Z",
   "status": {
     "state": "ready",
     "message": "市場データを正常に取得しました。"
@@ -27,17 +27,17 @@
     },
     "brent": {
       "label": "Brent Crude Oil Futures",
-      "value": 87.73,
-      "delta": 0.0,
+      "value": 87.79,
+      "delta": 0.06,
       "unit": "USD/bbl",
       "decimals": 2,
-      "observed_at": "2026-12-24T17:30:00Z",
+      "observed_at": "2026-12-28T03:00:00Z",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF/"
     },
     "us10y": {
       "label": "US 10-Year Treasury Yield",
       "value": 5.028,
-      "delta": -0.004,
+      "delta": 0.0,
       "unit": "%",
       "decimals": 3,
       "observed_at": "2026-12-24T17:30:00Z",
